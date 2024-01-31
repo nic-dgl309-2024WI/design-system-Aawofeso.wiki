@@ -31,6 +31,7 @@
 * Welcoming Banner: Featuring a captivating image of the nursery and a welcoming message.
 * Latest Plants Section: Showcases new plant arrivals and seasonal favorites with links to purchase.
 * Featured Products: Highlighting special offers or featured plant collections.
+* Social Media Engagement section
 * Testimonials: Showcasing customer feedback and stories.
 * Disclaimer
 ### Shop/Product List page
