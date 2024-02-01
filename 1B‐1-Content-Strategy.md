@@ -11,7 +11,7 @@
 ### Name: Dr. Patel (The educator)
 * The educator, Dr. Patel, seeks a resourceful nursery to provide diverse plant species for educational purposes, supporting botanical studies and enriching the learning experience for students.
 ## Need statements
-* A home gardener needs a way to explore a wide range of plants and gardening tools so that they can enhance their home garden.
+* A home gardener needs a way to explore a wide range of plants and gardening tools, seeking expert advice, so that they can enhance their home garden.
 * A professional gardener needs a way to access exclusive gardening supplies and expert advice so that they can cater to diverse client needs.
 * An educator needs a way to find educational resources and rare plant species so that they can support their research and teaching.
 ## Call to action (CTAs)
@@ -35,16 +35,17 @@
 * Testimonials: Showcasing customer feedback and stories.
 * Disclaimer
 ### Shop/Product List page
-* Indoor Plants: A variety of houseplants with care instructions and purchase options.
 * Outdoor Plants: Selection of outdoor plants suitable for different climates and garden types.
 * Rare Plants: Showcasing rare and exotic plants available for purchase.
 * Plant Care Products: Offering fertilizers, pots, tools, and other gardening essentials.
+### Services
+* 
 ### About us page
 * Our Story: Background information about Outback Nursery, its mission, and values.
 * Meet the Team: bios and photos of the nursery staff.
 * Sustainability Practices: Information on how the nursery contributes to environmental conservation.
 * Photo Gallery
-### FAQ and certificate page
+### FAQ page
 * Introduction to FAQ: A brief introduction explaining the purpose of the FAQ section. Encourage visitors to browse through common questions for quick assistance.
 * General Questions
 * Plant Care and Maintenance
