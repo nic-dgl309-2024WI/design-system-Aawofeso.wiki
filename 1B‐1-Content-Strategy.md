@@ -15,7 +15,7 @@
 * A professional gardener needs a way to access exclusive gardening supplies and expert advice so that they can cater to diverse client needs.
 * An educator needs a way to find educational resources and rare plant species so that they can support their research and teaching.
 ## Call to action (CTAs)
-* Outback Nursery aims to expand its customer base and increase online plant sales: Explore Plants & Tools
+* Outback Nursery aims to expand its customer base and increase online plant sales: Explore our Garden Treasures
 * Outback Nursery focuses on promoting visits to their nursery: Visit our Nursery Today
 * They aim to strengthen their online community and enhance visits to both their physical and online stores through the use of social media platforms, such as Facebook: Join our Facebook community
 ## Content outline
