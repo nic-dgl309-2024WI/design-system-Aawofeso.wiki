@@ -34,7 +34,7 @@
 * Social Media Engagement section
 * Testimonials: Showcasing customer feedback and stories.
 * Disclaimer
-### Product List page
+### Product page
 * Outdoor Plants: Selection of outdoor plants suitable for different climates and garden types.
 * Plant Care Products: Offering fertilizers, pots, tools, and other gardening essentials.
 ### Services
