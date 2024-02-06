@@ -2,7 +2,7 @@
 ## Business goals
 * Outback Nursery aims to expand its customer base and increase plant sales.
 * Outback Nursery focuses on promoting visits to their nursery.
-* They aim to strengthen their online community and enhance visits to both their physical and online stores through the use of social media platforms, such as Facebook.
+* They aim to strengthen their online community and enhance visits to both their physical and online store through the use of social media platforms, such as Facebook.
 ## User personas
 ### Name: Sarah (Garden Enthusiast)
 * Gardening enthusiast Sarah seeks a diverse selection of plants to enhance her home garden and is eager to find expert advice on proper care and maintenance.
@@ -34,7 +34,7 @@
 * Social Media Engagement section
 * Testimonials: Showcasing customer feedback and stories.
 * Disclaimer
-### Shop/Product List page
+### Product List page
 * Outdoor Plants: Selection of outdoor plants suitable for different climates and garden types.
 * Plant Care Products: Offering fertilizers, pots, tools, and other gardening essentials.
 ### Services
