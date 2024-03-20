@@ -5,19 +5,9 @@
 3. Developed the wireframes for the Outback Nursery website.
 4. Coded the layout of the design system pages.
 ## Feedback
-1. Design template page: The feedback gotten for the template page include;
-* Top bar was not laid out properly.
-* Side Nav was not present on the desktop at all times.
-* The hover state did not meet the accessibility requirement.
-2. Color page: The feedback gotten for the color page include;
-* Labels did not meet accessibility standards.
-* Color selections were not appropriate for the client.
-3. Typography page: The feedback gotten for the typography page include;
-* Typeface not appropriate for the client.
-* Typeface could not be differentiated just by visuals.
-4. Code: The feedback gotten for the overall coding included;
-* Every class did not have a namespace
-* Content blocks were not commented in html
+* The About Me page - incomplete. 
+* Navigation - The side nav needs a background. 
+* Spacing and containers - incomplete. 
 ## Revisions
 1. Design template page: The revisions made to the template page include;
 * Top Bar Layout: Adjustments were made to ensure the top bar is laid out properly.
