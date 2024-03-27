@@ -9,29 +9,16 @@
 * Navigation - The side nav needs a background. 
 * Spacing and containers - incomplete. 
 ## Revisions
-1. Design template page: The revisions made to the template page include;
-* Top Bar Layout: Adjustments were made to ensure the top bar is laid out properly.
-* Side Navigation: Implemented a persistent side navigation on the desktop view to ensure it's available at all times.
-* Hover States: Improved hover states to meet accessibility requirements.
-2. Color page: The revisions made to the color page include;
-* Color Selections: Reworked the color palette to better suit the client's needs and preferences.
-* Accessibility Labels: Revised labels to meet accessibility standards, ensuring that all text is legible and easily understandable.
-3. Typography page: The revisions made to the typography page include;
-* Typeface Selection: Changed the typeface to better match the client's brand and message.
-4. Code: The revisions made to the codes include;
-* Namespaces for Classes: Introduced namespaces for all classes to prevent conflicts and improve code modularity and maintenance.
-* HTML Comments: Added comments to content blocks within the HTML to improve code readability and maintainability, making it easier for future developers to understand and modify the code.
+1. The About Me Page - Incomplete: This feedback highlights a crucial missing element that could connect users personally to the website creator or the brand. To address this:
+* Revision Plan: Dedicate time to finalize the content for the "About Me" page. Include personal insights, professional achievements, or brand values that would engage users more deeply. Ensure the design aligns with the overall website aesthetic for consistency.
+2. Navigation - The Side Nav Needs a Background: This feedback points to a potential usability issue where the navigation might not be visually distinct from the rest of the content.
+* Revision Plan: Introduce a subtle background color or a shadow to the side navigation to enhance its visibility and separation from the content area. Test different styles to find the best fit that maintains the website's design integrity and improves user navigation.
+3. Spacing and Containers - Incomplete: Receiving this feedback indicates that the implementation of spacing and containers may not be fully realized or consistent across pages.
+* Revision Plan: Conduct a thorough review of all pages, focusing on the consistency of spacing and the effective use of containers. Adjust margins, padding, and container sizes as needed to ensure a harmonious layout. Consider using a grid system if not already in place for more consistent spacing.
 ## Reflections
-* What I Learned:
-1.  The importance of accessibility in web design was reinforced, especially in ensuring that all users can navigate and interact with the site comfortably.
-2. I learned more about effective coding practices, such as the use of namespaces and commenting, which are crucial for maintaining and scaling projects.
-3. The value of client feedback in the design process became clear, highlighting areas for improvement and ensuring the final product aligns with client expectations and brand identity.
-* Looking Back:
-1. In future projects, I would incorporate accessibility checks and client feedback earlier in the design process to minimize revisions and ensure a more user- and client-centered approach from the start.
-2. I would also spend more time planning the architecture and organization of the code to make it more maintainable and scalable. 
-* Moving Ahead:
-1. I feel positive about the progress made on the project and the improvements implemented based on the feedback.
-2. My main concern moving forward is ensuring continuous improvement in accessibility and user experience, keeping abreast of best practices and standards in web design and development.
-
-Despite the challenges, I'm excited about how the project is going and looking forward to improving it further. This has been a rewarding experience that has prepared me well for future projects.
-
+* Developed the Spacing Page: Successfully creating this page indicates a strong understanding of layout principles, which are crucial for a cohesive user experience. It shows an ability to apply consistent spacing throughout the design, enhancing readability and user navigation.
+* Developed the Container Page: Completing this page demonstrates an understanding of how to effectively use containers to group elements, manage layout structures, and ensure content scalability across different device sizes.
+* Developed the Wireframes for the Outback Nursery Website: The completion of wireframes is a critical step in visualizing the structure and layout of the website. This task reflects an ability to plan and conceptualize the user journey, key functionalities, and the overall aesthetic of the site.
+* Coded the Layout of the Design System Pages: This indicates not only a good grasp of coding but also an understanding of design systems as a whole. It shows an ability to translate design concepts into functional, reusable code that adheres to the established design system guidelines.
+### Moving Forward
+The feedback received serves as a constructive foundation for refining the website and enhancing its functionality and aesthetic appeal. Addressing the incomplete areas and implementing the suggested revisions will not only improve the overall user experience but also demonstrate a commitment to continuous improvement and attention to detail. Furthermore, revisiting the tasks completed with a critical eye for perfection will ensure that the final product is polished, professional, and poised for success.
