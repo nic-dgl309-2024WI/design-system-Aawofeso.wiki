@@ -10,11 +10,11 @@
 * Spacing and containers - incomplete. 
 ## Revisions
 1. The About Me Page - Incomplete: This feedback highlights a crucial missing element that could connect users personally to the website creator or the brand. To address this:
-* Revision Plan: Dedicate time to finalize the content for the "About Me" page. Include personal insights, professional achievements, or brand values that would engage users more deeply. Ensure the design aligns with the overall website aesthetic for consistency.
+* Action Taken: Completed the "About Me" page by adding detailed content that includes personal stories, professional milestones, and brand philosophy, ensuring it aligns with the overall design aesthetic of the website.
 2. Navigation - The Side Nav Needs a Background: This feedback points to a potential usability issue where the navigation might not be visually distinct from the rest of the content.
-* Revision Plan: Introduce a subtle background color or a shadow to the side navigation to enhance its visibility and separation from the content area. Test different styles to find the best fit that maintains the website's design integrity and improves user navigation.
+* Action Taken: Improved the side navigation by adding a distinct background color to ensure it stands out from the main content. This change enhances usability by making the navigation elements more visually distinct and easier to use.
 3. Spacing and Containers - Incomplete: Receiving this feedback indicates that the implementation of spacing and containers may not be fully realized or consistent across pages.
-* Revision Plan: Conduct a thorough review of all pages, focusing on the consistency of spacing and the effective use of containers. Adjust margins, padding, and container sizes as needed to ensure a harmonious layout. Consider using a grid system if not already in place for more consistent spacing.
+* Action Taken: Conducted a detailed review and revision of the spacing and container usage across all pages to ensure consistency. Adjusted margins and padding, and standardized container sizes using a grid system for better visual harmony and layout precision.
 ## Reflections
 * Developed the Spacing Page: Successfully creating this page indicates a strong understanding of layout principles, which are crucial for a cohesive user experience. It shows an ability to apply consistent spacing throughout the design, enhancing readability and user navigation.
 * Developed the Container Page: Completing this page demonstrates an understanding of how to effectively use containers to group elements, manage layout structures, and ensure content scalability across different device sizes.
